@@ -6,7 +6,7 @@
 
 **Kaggle Competition:** [smart-mcq-solver-challenge](https://www.kaggle.com/t/c6990d8779854a38ba879d694cbb0574)
 
-**W&B Project:** `dl-genai-mcq`
+**W&B Project:** `24f3003504-t22026`
 
 ## Problem
 
