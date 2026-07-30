@@ -1,8 +1,11 @@
 # Smart MCQ Solver
 
 **Course:** BSDA2001P — Deep Learning & Generative AI Project
+
 **Author:** 24f3003504 SAKSHI JAYVANT DAVKHAR
+
 **Kaggle Competition:** [smart-mcq-solver-challenge](https://www.kaggle.com/t/c6990d8779854a38ba879d694cbb0574)
+
 **W&B Project:** `dl-genai-mcq`
 
 ## Problem
