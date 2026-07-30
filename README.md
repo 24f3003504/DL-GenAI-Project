@@ -1,9 +1,12 @@
 # Smart MCQ Solver
 
 **Course:** BSDA2001P — Deep Learning & Generative AI Project
-**Author:** 24f3003504
+
+**Author:** 24f3003504 SAKSHI JAYVANT DAVKHAR
+
 **Kaggle Competition:** [smart-mcq-solver-challenge](https://www.kaggle.com/t/c6990d8779854a38ba879d694cbb0574)
-**W&B Project:** `dl-genai-mcq`
+
+**W&B Project:** `24f3003504-t22026`
 
 ## Problem
 
@@ -15,12 +18,12 @@ All validation numbers below are on a corrected, leak-free GroupKFold split (see
 
 | Approach | Val mAP@3 | Kaggle LB |
 |---|---|---|
-| TF-IDF baseline (zero-training) | 0.3532 | — |
-| MiniLM zero-shot (zero-training) | 0.4231 | — |
+| TF-IDF baseline (zero-training) | 0.3532 | 0.3645 |
+| MiniLM zero-shot (zero-training) | 0.4231 | not submitted |
 | **Model 1:** From-scratch MLP | 0.4629 | 0.4975 |
-| **Model 2:** DistilBERT (fine-tuned) | 0.4829 | **0.73105** |
-| Model 2 + RAG | 0.4533 | — |
-| **Model 3:** DeBERTa-v3-small (open choice) | 0.3483 | not submitted |
+| **Model 2:** DistilBERT (fine-tuned) | 0.4829 | **0.73108** |
+| Model 2 + RAG | 0.4533 | not submitted |
+| **Model 3:** DeBERTa-v3-small (open choice) | 0.3483 | 0.36076 |
 
 Model 2 is the best submission and clears the 0.73 leaderboard cutoff.
 
